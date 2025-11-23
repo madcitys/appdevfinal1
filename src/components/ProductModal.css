@@ -1,0 +1,161 @@
+/* Overlay style for react-modal */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(115, 92, 59, 0.6); /* dark brown overlay */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+/* Base modal style */
+.product-modal {
+  width: 90vw;
+  max-width: 500px;
+  min-width: 300px;
+  margin: auto;
+  border-radius: 16px;
+  padding: 1.5rem;
+  color: #383530; /* dark text */
+  background-color: #ffffff; /* light cream */
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  border: none;
+}
+
+/* Title */
+.product-modal h2 {
+  text-align: left;
+  color:  #06402a;
+  margin-bottom: 1rem;
+  line-height: 1.1;
+}
+
+/* Carousel container */
+.carousel-container {
+  position: relative;
+  margin-bottom: 1rem;
+  background: #f0f0f0;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  max-height: 250px;
+  height: 250px;
+  width: 100%;
+}
+
+.carousel-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border-radius: 12px;
+}
+
+/* Carousel nav buttons */
+.carousel-button {
+  background: #06402a; /* accent orange */
+  color: #f0f0f0;
+  font-size: 1.5rem;
+  border: none;
+  padding: 0.25rem 0.75rem;
+  cursor: pointer;
+  border-radius: 50%;
+}
+
+/* Type/size buttons */
+.size-button {
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  border: 1px solid #9b9b9b;
+  background: #f0f0f0;
+  cursor: pointer;
+  color: #06402a;
+  transition: all 0.2s;
+  text-align: left;
+  font-size: 0.75rem;
+}
+
+.size-button.selected {
+  border: 2px solid #06402a;
+  background: #06402a;
+  color: #f0f0f0;
+}
+
+/* Quantity buttons */
+.quantity-btn {
+  padding: 0.4rem 0.8rem;
+  background-color: #06402a;
+  border: 1px solid #735c3b;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 1rem;
+  color: #f0f0f0;
+  cursor: pointer;
+}
+
+.quantity-btn:hover {
+  background-color: #e6ac4c;
+}
+
+/* Description box */
+.description-box {
+  margin-bottom: 1rem;
+  padding: 0.75rem 1rem;
+  font-size: 0.95rem;
+  line-height: 1.3;
+  background-color: #f9f9f9;
+  color: #3f3d39;
+  border-radius: 10px;
+  white-space: pre-wrap;
+  word-break: break-word;
+  box-shadow: inset 0 0 5px rgba(210, 210, 210, 0.05);
+}
+
+/* Footer buttons */
+.cancel-button {
+  padding: 0.75rem 1.5rem;
+  border-radius: 8px;
+  border: 1px solid #735c3b;
+  background-color: #f1eee3;
+  color: #735c3b;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.add-button {
+  padding: 0.75rem 1.5rem;
+  background-color: #06402a; /* solid accent color */
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  color: #f0f0f0; /* light cream text */
+  cursor: pointer;
+}
+
+.add-button:hover {
+  background-color: #ffbd59; /* slightly darker on hover */
+}
+
+
+/* Sticky footer */
+.modal-footer {
+  flex-shrink: 0;
+  position: sticky;
+  bottom: 0;
+  background-color: #f9f9f9;
+  padding: 1rem 0;
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #06402a;
+  z-index: 10;
+}
